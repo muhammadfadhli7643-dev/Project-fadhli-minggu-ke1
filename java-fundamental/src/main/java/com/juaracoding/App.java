@@ -1,5 +1,7 @@
 package com.juaracoding;
 
+import com.juaracoding.oop.LoginPage;
+
 public class App {
     public static void main(String[] args) {
         System.out.println("juara coding");
@@ -25,5 +27,10 @@ public class App {
 
         int hasil = 12 % 2;
         System.out.println(hasil);
+
+        LoginPage loginPage = new LoginPage();
+        loginPage.inputUsername("admin");
+        loginPage.inputPassword("indonesia");
+        loginPage.clickLogin();
     }
 }
