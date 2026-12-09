@@ -1,4 +1,7 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.tests;
+
+import com.juaracoding.pom.driver.ChromeDriver;
+import com.juaracoding.pom.driver.WebDriver;
 
 // Superclass untuk semua test: mengurus setup, teardown, dan pencatatan hasil
 public class BaseTest {

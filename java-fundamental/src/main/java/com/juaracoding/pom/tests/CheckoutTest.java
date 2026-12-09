@@ -1,6 +1,9 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.tests;
 
-// INHERITANCE: CheckoutTest mewarisi BaseTest (dapat setUp, tearDown, recordTestResult, driver)
+import com.juaracoding.pom.pages.CartPage;
+import com.juaracoding.pom.pages.PaymentPage;
+
+// INHERITANCE: CheckoutTest mewarisi BaseTest (satu package, jadi tidak perlu import BaseTest)
 public class CheckoutTest extends BaseTest {
 
     private static final double TOLERANCE = 0.001;          // toleransi perbandingan nominal double

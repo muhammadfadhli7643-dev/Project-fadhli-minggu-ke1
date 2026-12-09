@@ -1,26 +1,27 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.pages;
+
+import com.juaracoding.pom.driver.WebDriver;
 
 // INHERITANCE: CartPage mewarisi BasePage (mendapat field 'driver')
 public class CartPage extends BasePage {
 
     // ENCAPSULATION: locator dibuat private, test dari luar tidak bisa mengubahnya
-    private String itemTitle = "h2.cart-item-title"; // locator judul barang
-    private String quantityInput = "input#quantity"; // locator kolom kuantitas
-    private String checkoutButton = "button#checkout"; // locator tombol checkout
+    private String itemTitle = "h2.cart-item-title";        // locator judul barang
+    private String quantityInput = "input#quantity";        // locator kolom kuantitas
+    private String checkoutButton = "button#checkout";      // locator tombol checkout
 
     // Data mock keranjang (state milik objek ini)
-    private double itemPrice = 150000.0; // harga satuan barang (simulasi)
-    private int quantity = 1; // kuantitas awal
+    private double itemPrice = 150000.0;                    // harga satuan barang (simulasi)
+    private int quantity = 1;                               // kuantitas awal
 
-    // Constructor: super(driver) memanggil constructor BasePage untuk menyimpan
-    // driver
+    // Constructor: super(driver) memanggil constructor BasePage untuk menyimpan driver
     public CartPage(WebDriver driver) {
         super(driver);
     }
 
     // Method aksi: mengisi kuantitas barang
     public void setQuantity(int qty) {
-        this.quantity = qty; // simpan kuantitas ke state objek
+        this.quantity = qty;                                 // simpan kuantitas ke state objek
         driver.sendKeys(quantityInput, String.valueOf(qty)); // String.valueOf mengubah int menjadi String
     }
 
@@ -29,8 +30,7 @@ public class CartPage extends BasePage {
         driver.click(checkoutButton);
     }
 
-    // Method non-void: mengembalikan subtotal = harga x kuantitas (dipakai test
-    // untuk verifikasi harga)
+    // Method non-void: mengembalikan subtotal = harga x kuantitas (dipakai test untuk verifikasi harga)
     public double getSubtotal() {
         return itemPrice * quantity;
     }
@@ -39,6 +39,6 @@ public class CartPage extends BasePage {
     @Override
     public boolean isDisplayed() {
         System.out.println("[Verify] Memeriksa apakah Cart Page ditampilkan (" + itemTitle + ") ...");
-        return true; // mock: selalu dianggap tampil
+        return true;                                         // mock: selalu dianggap tampil
     }
 }

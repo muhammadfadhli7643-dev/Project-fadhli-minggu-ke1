@@ -1,4 +1,4 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.driver;
 
 // 'implements' = class ini berjanji mengisi semua method milik interface WebDriver
 public class ChromeDriver implements WebDriver {
@@ -16,6 +16,11 @@ public class ChromeDriver implements WebDriver {
     @Override
     public void click(String locator) {
         System.out.println("[Chrome] Mengklik elemen [" + locator + "]");
+    }
+
+    @Override
+    public String getText(String locator) {
+        return "Mock Text Chrome";                // respons palsu (mock) karena tidak ada browser sungguhan
     }
 
     @Override

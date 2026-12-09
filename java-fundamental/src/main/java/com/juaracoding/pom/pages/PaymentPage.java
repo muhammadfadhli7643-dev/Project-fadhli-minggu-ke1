@@ -1,6 +1,9 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.pages;
+
+import com.juaracoding.pom.driver.WebDriver;
 
 // extends = mewarisi BasePage (IS-A); implements = memenuhi kontrak Discountable (CAN-DO)
+// Discountable satu package dengan class ini, jadi tidak perlu di-import
 public class PaymentPage extends BasePage implements Discountable {
 
     // ENCAPSULATION: semua locator private

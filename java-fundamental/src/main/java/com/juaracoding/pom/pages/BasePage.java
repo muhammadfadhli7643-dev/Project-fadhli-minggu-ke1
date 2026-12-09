@@ -1,4 +1,6 @@
-package com.juaracoding.tugas;
+package com.juaracoding.pom.pages;
+
+import com.juaracoding.pom.driver.WebDriver;      // WebDriver ada di package lain, jadi harus di-import
 
 // Abstract class: induk semua Page Object; tidak bisa dibuat objeknya langsung dengan 'new BasePage()'
 public abstract class BasePage {
